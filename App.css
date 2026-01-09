@@ -1,0 +1,63 @@
+.chat-container {
+  width: 360px;
+  font-family: Arial, sans-serif;
+  position:absolute;
+  left: 350px;
+  top: 100px;
+}
+
+.chat-title {
+  text-align: center;
+  color: #333;
+}
+
+.chat-box {
+  height: 300px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  overflow-y: auto;
+  background-color: #fafafa;
+}
+
+.message {
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin: 6px 0;
+  max-width: 80%;
+  display: inline-block;
+}
+
+.user {
+  background-color: #007bff;
+  color: white;
+  float: right;
+  clear: both;
+}
+
+.bot {
+  background-color: #e5e5e5;
+  color: black;
+  float: left;
+  clear: both;
+}
+
+.chat-input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  box-sizing: border-box;
+}
+
+.send-btn {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background-color: #218838;
+}
